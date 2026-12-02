@@ -1,0 +1,32 @@
+# --- Your personal runtime state & data (NEVER commit) ---
+state.json
+candidates.json
+prices.json
+trades.jsonl
+run-log.md
+dashboard.html
+cards/
+pnl-card.png
+
+# --- Live mode: your config, session, positions, caches (NEVER commit) ---
+live_config.json
+live_session.json
+live_positions.json
+live_trades.jsonl
+live_capital_cache.json
+live_snapshot.json
+
+# --- Secrets ---
+.env
+*.keypair.json
+id.json
+*-keypair.json
+
+# --- Backups & scratch ---
+*.bak
+*.bak-*
+_snapshot*.json
+payload*.json
+__pycache__/
+*.pyc
+node_modules/
